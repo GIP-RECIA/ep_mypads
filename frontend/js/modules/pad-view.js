@@ -180,26 +180,26 @@ module.exports = (function () {
     var link = conf.URLS.RAWBASE.replace('mypads/', '') + 'p/' + c.pad._id + '?' + (p + a + co + n).replace('&', '');
     return [
       m('p.text-right', [
-        m('a', {
-          href: '#',
-          class: c.expandIframe() ? 'btn btn-default expand-toggle expanded' : 'btn btn-default expand-toggle',
-          title: c.expandIframe() ? conf.LANG.GROUP.PAD.REDUCE : conf.LANG.GROUP.PAD.EXPAND,
-          onclick: function (e) {
-            e.preventDefault();
-            if (c.expandIframe()) {
-              c.expandIframe(false);
-              expandPad.setWantExpandedPadCookie(false);
-            } else {
-              c.expandIframe(true);
-              expandPad.setWantExpandedPadCookie(true);
-            }
-            return true;
-          }
-        }, [
-          m('i', {
-            class: c.expandIframe() ? 'glyphicon glyphicon-resize-small' : 'glyphicon glyphicon-resize-full'
-          })
-        ]),
+        // m('a', {
+        //   href: '#',
+        //   class: c.expandIframe() ? 'btn btn-default expand-toggle expanded' : 'btn btn-default expand-toggle',
+        //   title: c.expandIframe() ? conf.LANG.GROUP.PAD.REDUCE : conf.LANG.GROUP.PAD.EXPAND,
+        //   onclick: function (e) {
+        //     e.preventDefault();
+        //     if (c.expandIframe()) {
+        //       c.expandIframe(false);
+        //       expandPad.setWantExpandedPadCookie(false);
+        //     } else {
+        //       c.expandIframe(true);
+        //       expandPad.setWantExpandedPadCookie(true);
+        //     }
+        //     return true;
+        //   }
+        // }, [
+        //   m('i', {
+        //     class: c.expandIframe() ? 'glyphicon glyphicon-resize-small' : 'glyphicon glyphicon-resize-full'
+        //   })
+        // ]),
         m('a.btn.btn-default.new-window', {
           href: link,
           target: '_blank',
