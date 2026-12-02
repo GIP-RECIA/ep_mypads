@@ -96,7 +96,7 @@ module.exports = (function () {
         (typeof(window.parent.displaymode) === 'undefined' ||
          window.parent.displaymode !== windowMode)
     ) {
-      window.parent.location.reload();
+      // window.parent.location.reload();
     }
   };
 
