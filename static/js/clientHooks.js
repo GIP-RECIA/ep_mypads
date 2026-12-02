@@ -33,13 +33,13 @@
 var $ = require('ep_etherpad-lite/static/js/rjquery').$;
 
 // Reload page on disconnect to prevent unauthorized access
-var automaticReconnect = require('ep_etherpad-lite/static/js/pad_automatic_reconnect');
-var showCountDownTimerToReconnectOnModal = automaticReconnect.showCountDownTimerToReconnectOnModal;
-automaticReconnect.showCountDownTimerToReconnectOnModal = function($modal, pad) {
-  if ($modal.is('.with_reconnect_timer')) {
-    location.reload();
-  }
-};
+// var automaticReconnect = require('ep_etherpad-lite/static/js/pad_automatic_reconnect');
+// var showCountDownTimerToReconnectOnModal = automaticReconnect.showCountDownTimerToReconnectOnModal;
+// automaticReconnect.showCountDownTimerToReconnectOnModal = function($modal, pad) {
+//   if ($modal.is('.with_reconnect_timer')) {
+//     location.reload();
+//   }
+// };
 
 exports.postToolbarInit = function (hook_name, args) {
   /*
